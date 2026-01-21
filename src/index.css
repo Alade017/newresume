@@ -1,0 +1,115 @@
+body {
+  background: url(./assets/img/background.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.main-page {
+  width: 80%;
+  background-color: #f0f8ff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 10px auto;
+}
+
+
+img {
+  border: 1px solid;
+}
+
+.image-card {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+
+.author-desc {
+  font-family: "Courier New", Courier, monospace;
+  font-style: italic;
+}
+
+.footer {
+  text-align: center;
+  padding: 10px;
+  background-color: #ddd;
+}
+
+.navbar>ul {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* ul {
+  display: inline;
+} */
+
+nav>ul>li {
+  list-style-type: none;
+  margin: 10px;
+}
+
+table {
+  width: 100%;
+  border: 1px solid black;
+  margin: 10px;
+  padding: 10px;
+}
+
+dt {
+  font-weight: bold;
+  font-size: 2em;
+}
+
+section {
+  padding: 10px;
+  /* border: 1px solid black; */
+  margin: 10px;
+} 
+
+.header {
+  text-align: center;
+  background-color: #f5f5f5e0;
+}
+
+.article {
+  padding: 10px;
+}
+
+a:link {
+  text-decoration: none;
+}
+
+a:hover {
+  color: #000;
+}
+
+p>a:link {
+  color: #080808;
+  text-decoration: underline;
+}
+
+p>a:hover {
+  color: #555;
+  text-decoration: underline;
+  font-style: italic;
+  font-weight: bold;
+}
+
+section::after {
+  content: "";
+  position: relative;
+}
+
+/* a img {
+  width: 28px;
+  background-color: #bbb;
+  padding: 10px;
+  border-radius: 75%;
+  position: absolute;
+} */
